@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR3ee023/jc/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷五伏人手少陽三焦經圖手少陽三焦經十七穴關衝二穴在手小指之端去爪甲角如韭葉灸三壯主風眩頭痛喉痹舌卷口乾心煩臂外廉痛手不及頭原注右取左左取右主肘疼不能自帶衣主背肩酸重面黑渴風熱病煩心心悶而汗不出掌中熱心痛身熱如火浸淫煩滿舌本痛寒熱淒索氣上不得臥霍亂肩中熱頭不可以顧胸中氣噎目生白翳腋門二穴在小指次指間陷者中灸三壯主呼吸短氣咽如息肉狀目澀目眩暴變耳聾手臂痛不能上下喜驚妄言面赤熱病先不樂頭痛面熱無汗風寒熱耳痛聾鳴牙齒痛咽外腫寒厥痎瘧中渚二穴在小指次指本節後間陷中灸三壯主頭重頷顱熱痛面赤目䀮䀮不明惡風寒嗌痛寒熱耳痛聾嘈嘈主咽腫肘臂痛手五指不得屈伸熱病汗不出目生翳膜久瘧陽池二穴在手表腕上陷者中灸三壯原注又名別陽主熱病汗不出寒熱瘧或因折傷手腕捉物不得肩背痛不得舉外關二穴在腕後二寸陷中主肘腕酸重屈伸難手十指盡痛不得握兼主耳淳淳渾渾而無所聞臂痿不仁臂不及頭支溝二穴在腕後三寸兩骨間陷中灸三壯主心痛如椎刺甚者手足寒至節不息者死主咳面赤面熱肘節痹臂酸腋腫熱病汗不出馬刀腫痿主漏主痂疥女人脊急目赤嗌痛暴喑霍亂四肢不舉嘔吐噤口不開暴啞不能言及腋脅痛會宗二穴在腕後三寸空中灸三壯主耳渾渾淳淳聾無所聞肌膚痛風癇三陽絡二穴在臂上大交脈支溝上一寸灸七壯主嗜臥四肢不欲動搖耳卒聾齒齲暴啞不能言四瀆二穴在肘前五寸外廉陷中主呼吸短氣咽中如息肉狀耳暴聾及牙痛天井二穴在肘後外大骨後一寸兩筋間陷者中屈肘得之灸三壯甄權云曲肘後一寸叉手按膝頭取之主大風默默不知所痛悲傷不樂悲愁恍惚瘧食時發心痛驚瘈主癲病羊癇吐舌羊鳴戾頸肩痛痿痹不仁肩下不可屈伸肩肉麻木咳嗽上氣唾膿不嗜食風痹清冷泉二穴在肘上三寸伸肘取之原注又名清冷淵青靈灸三壯主臑縱肩不舉不能帶衣頭痛振寒目黃脅痛消濼二穴在肩下臂外開腋斜肘分下行灸三壯主寒熱痛痹頭痛項如拔不可左右顧頸有大氣天宗二穴在秉風后大骨下陷中主肩重臂痛肘後廉痛頰頷痛臑腧二穴俠肩髎後大骨下胛上廉陷下灸三壯主寒熱肩腫引胛中痛臂酸無力肩外腧二穴在肩胛上廉去脊三寸陷者中灸三壯主肩甲痛而寒至肘寒熱引項急強左右不顧肩中腧二穴在肩甲內廉去脊二寸陷者中灸三壯主小兒奶瀝目不明寒熱目視不明咳嗽上氣唾血曲垣二穴在肩中央曲胛陷者中按之應手痛灸十壯主肩甲周痹主氣注肩膊拘急疼悶
+  hash: sha256:6da145890182206cff9d44e453ed788c676f843e1f85e6b5b2e6f0bd98574aee
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ee023_jc_005-d6.h1s1}
+  - {type: 'tls:div-start', offset: 2, content: '', id: KR3ee023_jc_005-d6d2, level: 2, head_text: 伏人手少陽三焦經圖}
+  - {type: 'tls:head', offset: 2, content: '', id: KR3ee023_jc_005-d6.d2.h1s1}
+  - {type: 'tls:div-start', offset: 11, content: '', id: KR3ee023_jc_005-d6.d2d4, level: 3, head_text: 手少陽三焦經十七穴}
+  - {type: 'tls:head', offset: 11, content: '', id: KR3ee023_jc_005-d6.d2.d4.h1s1}
+  - {type: 'tls:div-start', offset: 20, content: '', id: KR3ee023_jc_005-d6.d2.d4d2, level: 4, head_text: 關衝二穴}
+  - {type: 'tls:head', offset: 20, content: '', id: KR3ee023_jc_005-d6.d2.d4.d2.h1s1}
+  - {type: 'tls:div-end', offset: 139, content: '', id: KR3ee023_jc_005-d6.d2.d4d2}
+  - {type: 'tls:div-start', offset: 139, content: '', id: KR3ee023_jc_005-d6.d2.d4d3, level: 4, head_text: 腋門二穴}
+  - {type: 'tls:head', offset: 139, content: '', id: KR3ee023_jc_005-d6.d2.d4.d3.h1s1}
+  - {type: 'tls:div-end', offset: 214, content: '', id: KR3ee023_jc_005-d6.d2.d4d3}
+  - {type: 'tls:div-start', offset: 214, content: '', id: KR3ee023_jc_005-d6.d2.d4d4, level: 4, head_text: 中渚二穴}
+  - {type: 'tls:head', offset: 214, content: '', id: KR3ee023_jc_005-d6.d2.d4.d4.h1s1}
+  - {type: 'tls:div-end', offset: 282, content: '', id: KR3ee023_jc_005-d6.d2.d4d4}
+  - {type: 'tls:div-start', offset: 282, content: '', id: KR3ee023_jc_005-d6.d2.d4d5, level: 4, head_text: 陽池二穴}
+  - {type: 'tls:head', offset: 282, content: '', id: KR3ee023_jc_005-d6.d2.d4.d5.h1s1}
+  - {type: 'tls:div-end', offset: 328, content: '', id: KR3ee023_jc_005-d6.d2.d4d5}
+  - {type: 'tls:div-start', offset: 328, content: '', id: KR3ee023_jc_005-d6.d2.d4d6, level: 4, head_text: 外關二穴}
+  - {type: 'tls:head', offset: 328, content: '', id: KR3ee023_jc_005-d6.d2.d4.d6.h1s1}
+  - {type: 'tls:div-end', offset: 374, content: '', id: KR3ee023_jc_005-d6.d2.d4d6}
+  - {type: 'tls:div-start', offset: 374, content: '', id: KR3ee023_jc_005-d6.d2.d4d7, level: 4, head_text: 支溝二穴}
+  - {type: 'tls:head', offset: 374, content: '', id: KR3ee023_jc_005-d6.d2.d4.d7.h1s1}
+  - {type: 'tls:div-end', offset: 466, content: '', id: KR3ee023_jc_005-d6.d2.d4d7}
+  - {type: 'tls:div-start', offset: 466, content: '', id: KR3ee023_jc_005-d6.d2.d4d8, level: 4, head_text: 會宗二穴}
+  - {type: 'tls:head', offset: 466, content: '', id: KR3ee023_jc_005-d6.d2.d4.d8.h1s1}
+  - {type: 'tls:div-end', offset: 495, content: '', id: KR3ee023_jc_005-d6.d2.d4d8}
+  - {type: 'tls:div-start', offset: 495, content: '', id: KR3ee023_jc_005-d6.d2.d4d9, level: 4, head_text: 三陽絡二穴}
+  - {type: 'tls:head', offset: 495, content: '', id: KR3ee023_jc_005-d6.d2.d4.d9.h1s1}
+  - {type: 'tls:div-end', offset: 533, content: '', id: KR3ee023_jc_005-d6.d2.d4d9}
+  - {type: 'tls:div-start', offset: 533, content: '', id: KR3ee023_jc_005-d6.d2.d4d10, level: 4, head_text: 四瀆二穴}
+  - {type: 'tls:head', offset: 533, content: '', id: KR3ee023_jc_005-d6.d2.d4.d10.h1s1}
+  - {type: 'tls:div-end', offset: 563, content: '', id: KR3ee023_jc_005-d6.d2.d4d10}
+  - {type: 'tls:div-start', offset: 563, content: '', id: KR3ee023_jc_005-d6.d2.d4d11, level: 4, head_text: 天井二穴}
+  - {type: 'tls:head', offset: 563, content: '', id: KR3ee023_jc_005-d6.d2.d4.d11.h1s1}
+  - {type: 'tls:div-end', offset: 667, content: '', id: KR3ee023_jc_005-d6.d2.d4d11}
+  - {type: 'tls:div-start', offset: 667, content: '', id: KR3ee023_jc_005-d6.d2.d4d12, level: 4, head_text: 清冷泉二穴}
+  - {type: 'tls:head', offset: 667, content: '', id: KR3ee023_jc_005-d6.d2.d4.d12.h1s1}
+  - {type: 'tls:div-end', offset: 711, content: '', id: KR3ee023_jc_005-d6.d2.d4d12}
+  - {type: 'tls:div-start', offset: 711, content: '', id: KR3ee023_jc_005-d6.d2.d4d13, level: 4, head_text: 消濼二穴}
+  - {type: 'tls:head', offset: 711, content: '', id: KR3ee023_jc_005-d6.d2.d4.d13.h1s1}
+  - {type: 'tls:div-end', offset: 749, content: '', id: KR3ee023_jc_005-d6.d2.d4d13}
+  - {type: 'tls:div-start', offset: 749, content: '', id: KR3ee023_jc_005-d6.d2.d4d14, level: 4, head_text: 天宗二穴}
+  - {type: 'tls:head', offset: 749, content: '', id: KR3ee023_jc_005-d6.d2.d4.d14.h1s1}
+  - {type: 'tls:div-end', offset: 774, content: '', id: KR3ee023_jc_005-d6.d2.d4d14}
+  - {type: 'tls:div-start', offset: 774, content: '', id: KR3ee023_jc_005-d6.d2.d4d15, level: 4, head_text: 臑腧二穴}
+  - {type: 'tls:head', offset: 774, content: '', id: KR3ee023_jc_005-d6.d2.d4.d15.h1s1}
+  - {type: 'tls:div-end', offset: 806, content: '', id: KR3ee023_jc_005-d6.d2.d4d15}
+  - {type: 'tls:div-start', offset: 806, content: '', id: KR3ee023_jc_005-d6.d2.d4d16, level: 4, head_text: 肩外腧二穴}
+  - {type: 'tls:head', offset: 806, content: '', id: KR3ee023_jc_005-d6.d2.d4.d16.h1s1}
+  - {type: 'tls:div-end', offset: 844, content: '', id: KR3ee023_jc_005-d6.d2.d4d16}
+  - {type: 'tls:div-start', offset: 844, content: '', id: KR3ee023_jc_005-d6.d2.d4d17, level: 4, head_text: 肩中腧二穴}
+  - {type: 'tls:head', offset: 844, content: '', id: KR3ee023_jc_005-d6.d2.d4.d17.h1s1}
+  - {type: 'tls:div-end', offset: 884, content: '', id: KR3ee023_jc_005-d6.d2.d4d17}
+  - {type: 'tls:div-start', offset: 884, content: '', id: KR3ee023_jc_005-d6.d2.d4d18, level: 4, head_text: 曲垣二穴}
+  - {type: 'tls:head', offset: 884, content: '', id: KR3ee023_jc_005-d6.d2.d4.d18.h1s1}
+  - {type: 'tls:div-end', offset: 919, content: '', id: KR3ee023_jc_005-d6.d2.d4d18}
+  - {type: 'tls:div-end', offset: 919, content: '', id: KR3ee023_jc_005-d6.d2d4}
+  - {type: 'tls:div-end', offset: 919, content: '', id: KR3ee023_jc_005-d6d2}
+metadata:
+  title: 西方子明堂灸經
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee023.xml
+hash: sha256:e97a507c85afa7f9ffcb0abebc5568426fbde847c65fcea3f0d8322f58b1d044

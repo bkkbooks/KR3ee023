@@ -1,0 +1,4180 @@
+canonical_identifier: bkk:krp/KR3ee023/v1
+canonical_location: https://kanripo.org/bkk/KR3ee023/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 西方子明堂灸經
+  identifiers:
+    krp: KR3ee023
+  tags:
+    kr-categories: KR3ee
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee023.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ee023_001.yaml, hash: 'sha256:b50930ddf3d26e4cc272afb12a031c19b1b649f27f524f5b290707721aa0d204'}
+  - {seq: 2, filename: KR3ee023_002.yaml, hash: 'sha256:4f009ce4d0c32cb1157ef26bde87adbcbbe5059234881cad1ee075a6b7ba80ea'}
+  - {seq: 3, filename: KR3ee023_003.yaml, hash: 'sha256:ee734e6e877110b1f30420fc21a9f59a0a2bac12b2c4d5d4a712b7f0f8b62416'}
+  - {seq: 4, filename: KR3ee023_004.yaml, hash: 'sha256:9fd63587682689dd8397bb582b72261f66ed7109b2f4f137796ec2a6cba0b466'}
+  - {seq: 5, filename: KR3ee023_005.yaml, hash: 'sha256:e97a507c85afa7f9ffcb0abebc5568426fbde847c65fcea3f0d8322f58b1d044'}
+  - {seq: 6, filename: KR3ee023_006.yaml, hash: 'sha256:e03cdb3935233a5339f2697d0ce96f91176d0bb5462aad641e71cd96dba33eef'}
+  - {seq: 7, filename: KR3ee023_007.yaml, hash: 'sha256:2d692bc2fec75d0bf452967527dd236e412010433f8e01b1d4fea20bfdafe60a'}
+  - {seq: 8, filename: KR3ee023_008.yaml, hash: 'sha256:fff851924b9b83aadc9a120f275f6cc32719bbdcbeea28662328c61634fec0f4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ee023_001.markers.yaml, hash: 'sha256:4715f91a34e697e8ea4e7dc4bd4e6d7e680a352cdf4d1d03af30820200ff03dc'}
+  - {seq: 2, role: markers, filename: assets/KR3ee023_002.markers.yaml, hash: 'sha256:beceb05af2abd8cfb1f4a5463d89e2dbe8fa3f8da092d8a9ef21f1323645d1c7'}
+  - {seq: 3, role: markers, filename: assets/KR3ee023_003.markers.yaml, hash: 'sha256:839cba1b1336f87c63b20d102aee42c3b05becea4513700d2c82e9c5f053d060'}
+  - {seq: 4, role: markers, filename: assets/KR3ee023_004.markers.yaml, hash: 'sha256:5d1daf1f912596ea3a4de3835976d6e60f09139812a7e0fc32dc190f01e07bab'}
+  - {seq: 6, role: markers, filename: assets/KR3ee023_006.markers.yaml, hash: 'sha256:43183f9d5e129f01c2bdb879d1a600d54e57424ad3c158b0e6292ac3c1f6deb8'}
+  - {seq: 7, role: markers, filename: assets/KR3ee023_007.markers.yaml, hash: 'sha256:d2cf0bca9f0509d4a7b9dad2a5eda52d89ba05266abcdc0c4509372b993f7c1e'}
+  - {seq: 8, role: markers, filename: assets/KR3ee023_008.markers.yaml, hash: 'sha256:e1429ffa3ad395f753cba4bae74f3e187af387dc2f6110538d7eb8068124a5e9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 5138
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 7
+  label: 正人頭面圖
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2d3
+    span:
+    - body
+    - 7
+    - 1659
+  label: 正人頭面三十六穴
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d2
+    span:
+    - body
+    - 15
+    - 299
+  label: 頭部中行四穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d2d2
+    span:
+    - body
+    - 21
+    - 88
+  label: 上星
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d2d3
+    span:
+    - body
+    - 88
+    - 145
+  label: 囟會
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d2d4
+    span:
+    - body
+    - 145
+    - 184
+  label: 前頂
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d2d5
+    span:
+    - body
+    - 184
+    - 299
+  label: 百會
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d3
+    span:
+    - body
+    - 299
+    - 392
+  label: 頭第二行三穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d3d2
+    span:
+    - body
+    - 305
+    - 340
+  label: 五處二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d3d3
+    span:
+    - body
+    - 340
+    - 357
+  label: 承光二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d3d4
+    span:
+    - body
+    - 357
+    - 392
+  label: 通天二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d4
+    span:
+    - body
+    - 392
+    - 519
+  label: 頭第三行三穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d4d2
+    span:
+    - body
+    - 398
+    - 453
+  label: 臨泣二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d4d3
+    span:
+    - body
+    - 453
+    - 501
+  label: 目窗二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d4d4
+    span:
+    - body
+    - 501
+    - 519
+  label: 正營二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d5
+    span:
+    - body
+    - 519
+    - 933
+  label: 正面部中行七穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d2
+    span:
+    - body
+    - 526
+    - 597
+  label: 神庭
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d3
+    span:
+    - body
+    - 597
+    - 606
+  label: 素髎
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d4
+    span:
+    - body
+    - 606
+    - 700
+  label: 水溝
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d5
+    span:
+    - body
+    - 700
+    - 733
+  label: 兌端
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d6
+    span:
+    - body
+    - 733
+    - 812
+  label: 齦交
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d7
+    span:
+    - body
+    - 812
+    - 892
+  label: 承漿
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d5d8
+    span:
+    - body
+    - 892
+    - 933
+  label: 廉泉
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d6
+    span:
+    - body
+    - 933
+    - 1103
+  label: 面部第二行六穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d2
+    span:
+    - body
+    - 940
+    - 974
+  label: 曲差二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d3
+    span:
+    - body
+    - 974
+    - 985
+  label: 攢竹二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d4
+    span:
+    - body
+    - 985
+    - 1003
+  label: 精明二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d5
+    span:
+    - body
+    - 1003
+    - 1051
+  label: 巨髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d6
+    span:
+    - body
+    - 1051
+    - 1068
+  label: 迎香二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d6d7
+    span:
+    - body
+    - 1068
+    - 1103
+  label: 禾髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d7
+    span:
+    - body
+    - 1103
+    - 1355
+  label: 面部第三行五穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d7d2
+    span:
+    - body
+    - 1110
+    - 1152
+  label: 陽白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d7d3
+    span:
+    - body
+    - 1152
+    - 1166
+  label: 承泣二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d7d4
+    span:
+    - body
+    - 1166
+    - 1203
+  label: 四白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d7d5
+    span:
+    - body
+    - 1203
+    - 1278
+  label: 地倉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d7d6
+    span:
+    - body
+    - 1278
+    - 1355
+  label: 大迎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d8
+    span:
+    - body
+    - 1355
+    - 1445
+  label: 面部第四行三穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d8d2
+    span:
+    - body
+    - 1362
+    - 1397
+  label: 本神二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d8d3
+    span:
+    - body
+    - 1397
+    - 1409
+  label: 絲竹空二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d8d4
+    span:
+    - body
+    - 1409
+    - 1445
+  label: 瞳子髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3d9
+    span:
+    - body
+    - 1445
+    - 1659
+  label: 面部第五行五穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d9d2
+    span:
+    - body
+    - 1452
+    - 1469
+  label: 頭維二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d9d3
+    span:
+    - body
+    - 1469
+    - 1516
+  label: 顴髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d9d4
+    span:
+    - body
+    - 1516
+    - 1572
+  label: 上關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d9d5
+    span:
+    - body
+    - 1572
+    - 1618
+  label: 下關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d3.d9d6
+    span:
+    - body
+    - 1618
+    - 1659
+  label: 頰車二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2d4
+    span:
+    - body
+    - 1659
+    - 2776
+  label: 正人胸膺圖
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4d4
+    span:
+    - body
+    - 1664
+    - 2010
+  label: 胸部中央直下七穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d2
+    span:
+    - body
+    - 1672
+    - 1749
+  label: 天突
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d3
+    span:
+    - body
+    - 1749
+    - 1786
+  label: 璇璣
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d4
+    span:
+    - body
+    - 1786
+    - 1826
+  label: 華蓋
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d5
+    span:
+    - body
+    - 1826
+    - 1870
+  label: 紫宮
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d6
+    span:
+    - body
+    - 1870
+    - 1918
+  label: 玉堂
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d7
+    span:
+    - body
+    - 1918
+    - 1974
+  label: 膻中
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d4d8
+    span:
+    - body
+    - 1974
+    - 2010
+  label: 中庭
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4d5
+    span:
+    - body
+    - 2010
+    - 2242
+  label: 胸部第二行六穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d2
+    span:
+    - body
+    - 2017
+    - 2053
+  label: 腧府二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d3
+    span:
+    - body
+    - 2053
+    - 2100
+  label: 或中二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d4
+    span:
+    - body
+    - 2100
+    - 2138
+  label: 神藏二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d5
+    span:
+    - body
+    - 2138
+    - 2176
+  label: 靈墟二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d6
+    span:
+    - body
+    - 2176
+    - 2205
+  label: 神封二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d5d7
+    span:
+    - body
+    - 2205
+    - 2242
+  label: 步郎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4d6
+    span:
+    - body
+    - 2242
+    - 2465
+  label: 胸部第三行六穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d2
+    span:
+    - body
+    - 2249
+    - 2291
+  label: 氣戶二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d3
+    span:
+    - body
+    - 2291
+    - 2332
+  label: 庫房二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d4
+    span:
+    - body
+    - 2332
+    - 2381
+  label: 屋翳二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d5
+    span:
+    - body
+    - 2381
+    - 2419
+  label: 膺窗二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d6
+    span:
+    - body
+    - 2419
+    - 2426
+  label: 乳中二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d6d7
+    span:
+    - body
+    - 2426
+    - 2465
+  label: 乳根二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4d7
+    span:
+    - body
+    - 2465
+    - 2776
+  label: 胸部第四行六穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d2
+    span:
+    - body
+    - 2472
+    - 2527
+  label: 雲門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d3
+    span:
+    - body
+    - 2527
+    - 2614
+  label: 中府二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d4
+    span:
+    - body
+    - 2614
+    - 2663
+  label: 周滎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d5
+    span:
+    - body
+    - 2663
+    - 2698
+  label: 胸鄉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d6
+    span:
+    - body
+    - 2698
+    - 2742
+  label: 天溪二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d4.d7d7
+    span:
+    - body
+    - 2742
+    - 2776
+  label: 食竇二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2d5
+    span:
+    - body
+    - 2776
+    - 5138
+  label: 正人腹肚之圖
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5d4
+    span:
+    - body
+    - 2782
+    - 3981
+  label: 腹中第一行十五穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d2
+    span:
+    - body
+    - 2790
+    - 2803
+  label: 鳩尾
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d3
+    span:
+    - body
+    - 2803
+    - 2882
+  label: 巨闕
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d4
+    span:
+    - body
+    - 2882
+    - 2969
+  label: 上管
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d5
+    span:
+    - body
+    - 2969
+    - 3130
+  label: 中管
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d6
+    span:
+    - body
+    - 3130
+    - 3143
+  label: 建里
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d7
+    span:
+    - body
+    - 3143
+    - 3196
+  label: 下管
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d8
+    span:
+    - body
+    - 3196
+    - 3253
+  label: 水分
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d9
+    span:
+    - body
+    - 3253
+    - 3405
+  label: 石門
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d10
+    span:
+    - body
+    - 3405
+    - 3455
+  label: 臍中
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d11
+    span:
+    - body
+    - 3455
+    - 3531
+  label: 陰交
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d12
+    span:
+    - body
+    - 3531
+    - 3601
+  label: 氣海
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d13
+    span:
+    - body
+    - 3601
+    - 3744
+  label: 關元
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d14
+    span:
+    - body
+    - 3744
+    - 3874
+  label: 中極
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d15
+    span:
+    - body
+    - 3874
+    - 3920
+  label: 曲骨
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d4d16
+    span:
+    - body
+    - 3920
+    - 3981
+  label: 會陰
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5d5
+    span:
+    - body
+    - 3981
+    - 4406
+  label: 腹第二行十一穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d2
+    span:
+    - body
+    - 3988
+    - 4056
+  label: 幽門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d3
+    span:
+    - body
+    - 4056
+    - 4144
+  label: 通谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d4
+    span:
+    - body
+    - 4144
+    - 4200
+  label: 陰都二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d5
+    span:
+    - body
+    - 4200
+    - 4255
+  label: 石關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d6
+    span:
+    - body
+    - 4255
+    - 4279
+  label: 商曲二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d7
+    span:
+    - body
+    - 4279
+    - 4312
+  label: 肓腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d8
+    span:
+    - body
+    - 4312
+    - 4345
+  label: 中注二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d9
+    span:
+    - body
+    - 4345
+    - 4399
+  label: 四滿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d5d10
+    span:
+    - body
+    - 4399
+    - 4406
+  label: 氣穴大赫橫骨佚
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5d6
+    span:
+    - body
+    - 4406
+    - 4831
+  label: 腹第三行十二穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d2
+    span:
+    - body
+    - 4413
+    - 4427
+  label: 不容承滿梁門關門太乙滑肉門佚
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d3
+    span:
+    - body
+    - 4427
+    - 4545
+  label: 天樞二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d4
+    span:
+    - body
+    - 4545
+    - 4571
+  label: 外陵二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d5
+    span:
+    - body
+    - 4571
+    - 4617
+  label: 大巨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d6
+    span:
+    - body
+    - 4617
+    - 4658
+  label: 水道二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d7
+    span:
+    - body
+    - 4658
+    - 4686
+  label: 歸來二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d6d8
+    span:
+    - body
+    - 4686
+    - 4831
+  label: 氣衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5d7
+    span:
+    - body
+    - 4831
+    - 5138
+  label: 腹第四行七穴
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d2
+    span:
+    - body
+    - 4837
+    - 4933
+  label: 期門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d3
+    span:
+    - body
+    - 4933
+    - 4968
+  label: 日月二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d4
+    span:
+    - body
+    - 4968
+    - 4981
+  label: 腹哀二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d5
+    span:
+    - body
+    - 4981
+    - 5029
+  label: 大橫二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d6
+    span:
+    - body
+    - 5029
+    - 5060
+  label: 腹結二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d7
+    span:
+    - body
+    - 5060
+    - 5094
+  label: 府舍二穴
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ee023_jc_001-d2.d5.d7d8
+    span:
+    - body
+    - 5094
+    - 5138
+  label: 衝門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 1868
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 728
+  label: 正人手太陰肺經圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2d4
+    span:
+    - body
+    - 10
+    - 728
+  label: 手太陰肺經十穴
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d2
+    span:
+    - body
+    - 17
+    - 85
+  label: 少商二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d3
+    span:
+    - body
+    - 85
+    - 179
+  label: 魚際二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d4
+    span:
+    - body
+    - 179
+    - 259
+  label: 太泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d5
+    span:
+    - body
+    - 259
+    - 271
+  label: 經渠二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d6
+    span:
+    - body
+    - 271
+    - 424
+  label: 列缺二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d7
+    span:
+    - body
+    - 424
+    - 454
+  label: 孔最二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d8
+    span:
+    - body
+    - 454
+    - 571
+  label: 尺澤二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d9
+    span:
+    - body
+    - 571
+    - 599
+  label: 俠白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d10
+    span:
+    - body
+    - 599
+    - 678
+  label: 天府二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d2.d4d11
+    span:
+    - body
+    - 678
+    - 728
+  label: 臑會二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3d3
+    span:
+    - body
+    - 728
+    - 1290
+  label: 正人手厥陰心主經圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3d4
+    span:
+    - body
+    - 737
+    - 1290
+  label: 手厥陰心主經八穴
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d2
+    span:
+    - body
+    - 745
+    - 810
+  label: 中衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d3
+    span:
+    - body
+    - 810
+    - 923
+  label: 勞宮二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d4
+    span:
+    - body
+    - 923
+    - 1036
+  label: 大陵二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d5
+    span:
+    - body
+    - 1036
+    - 1086
+  label: 內關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d6
+    span:
+    - body
+    - 1086
+    - 1165
+  label: 間使二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d7
+    span:
+    - body
+    - 1165
+    - 1196
+  label: 郄門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d8
+    span:
+    - body
+    - 1196
+    - 1256
+  label: 曲澤二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d3.d4d9
+    span:
+    - body
+    - 1256
+    - 1290
+  label: 天泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3d4
+    span:
+    - body
+    - 1290
+    - 1868
+  label: 正人手少陰心經圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4d4
+    span:
+    - body
+    - 1298
+    - 1868
+  label: 手少陰心經八穴
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d2
+    span:
+    - body
+    - 1305
+    - 1409
+  label: 少衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d3
+    span:
+    - body
+    - 1409
+    - 1506
+  label: 少府二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d4
+    span:
+    - body
+    - 1506
+    - 1583
+  label: 神門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d5
+    span:
+    - body
+    - 1583
+    - 1626
+  label: 陰郄二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d6
+    span:
+    - body
+    - 1626
+    - 1703
+  label: 通里二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d7
+    span:
+    - body
+    - 1703
+    - 1737
+  label: 靈道二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d8
+    span:
+    - body
+    - 1737
+    - 1832
+  label: 少海二穴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ee023_jc_002-d3.d4.d4d9
+    span:
+    - body
+    - 1832
+    - 1868
+  label: 極泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 1793
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 755
+  label: 正人足太陰脾經圖
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2d4
+    span:
+    - body
+    - 10
+    - 755
+  label: 足太陰脾經十一穴
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d2
+    span:
+    - body
+    - 18
+    - 90
+  label: 隱白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d3
+    span:
+    - body
+    - 90
+    - 143
+  label: 大都二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d4
+    span:
+    - body
+    - 143
+    - 222
+  label: 太白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d5
+    span:
+    - body
+    - 222
+    - 263
+  label: 公孫二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d6
+    span:
+    - body
+    - 263
+    - 368
+  label: 商丘二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d7
+    span:
+    - body
+    - 368
+    - 425
+  label: 三陰交二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d8
+    span:
+    - body
+    - 425
+    - 494
+  label: 漏谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d9
+    span:
+    - body
+    - 494
+    - 565
+  label: 地機二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d10
+    span:
+    - body
+    - 565
+    - 680
+  label: 陰陵泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d11
+    span:
+    - body
+    - 680
+    - 721
+  label: 血海二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d2.d4d12
+    span:
+    - body
+    - 721
+    - 755
+  label: 箕門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4d3
+    span:
+    - body
+    - 755
+    - 1793
+  label: 正人足陽明胃經圖
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3d4
+    span:
+    - body
+    - 763
+    - 1793
+  label: 足陽明胃經十五穴
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d2
+    span:
+    - body
+    - 771
+    - 855
+  label: 厲兌二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d3
+    span:
+    - body
+    - 855
+    - 908
+  label: 內庭二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d4
+    span:
+    - body
+    - 908
+    - 962
+  label: 陷谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d5
+    span:
+    - body
+    - 962
+    - 1047
+  label: 衝陽二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d6
+    span:
+    - body
+    - 1047
+    - 1115
+  label: 解谿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d7
+    span:
+    - body
+    - 1115
+    - 1200
+  label: 豐隆二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d8
+    span:
+    - body
+    - 1200
+    - 1285
+  label: 下廉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d9
+    span:
+    - body
+    - 1285
+    - 1323
+  label: 條口二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d10
+    span:
+    - body
+    - 1323
+    - 1382
+  label: 巨虛上廉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d11
+    span:
+    - body
+    - 1382
+    - 1606
+  label: 三里二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d12
+    span:
+    - body
+    - 1606
+    - 1643
+  label: 犢鼻二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d13
+    span:
+    - body
+    - 1643
+    - 1683
+  label: 梁丘二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d14
+    span:
+    - body
+    - 1683
+    - 1747
+  label: 陰市二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d15
+    span:
+    - body
+    - 1747
+    - 1758
+  label: 伏兔二穴
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ee023_jc_003-d4.d3.d4d16
+    span:
+    - body
+    - 1758
+    - 1793
+  label: 髀關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.h1s1
+    span:
+    - body
+    - 0
+    - 3888
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5d2
+    span:
+    - body
+    - 2
+    - 1028
+  label: 伏人頭圖
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2d4
+    span:
+    - body
+    - 6
+    - 159
+  label: 伏人頭上第一行五穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d4d2
+    span:
+    - body
+    - 15
+    - 59
+  label: 後頂
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d4d3
+    span:
+    - body
+    - 59
+    - 108
+  label: 強間
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d4d4
+    span:
+    - body
+    - 108
+    - 129
+  label: 腦戶
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d4d5
+    span:
+    - body
+    - 129
+    - 147
+  label: 風府
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d4d6
+    span:
+    - body
+    - 147
+    - 159
+  label: 啞門
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2d5
+    span:
+    - body
+    - 159
+    - 396
+  label: 伏人頭上第二行三穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d5d2
+    span:
+    - body
+    - 168
+    - 222
+  label: 絡卻二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d5d3
+    span:
+    - body
+    - 222
+    - 317
+  label: 玉枕二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d5d4
+    span:
+    - body
+    - 317
+    - 396
+  label: 天柱二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2d6
+    span:
+    - body
+    - 396
+    - 662
+  label: 伏人頭上第三行三穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d6d2
+    span:
+    - body
+    - 405
+    - 434
+  label: 承靈二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d6d3
+    span:
+    - body
+    - 434
+    - 539
+  label: 腦空二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d6d4
+    span:
+    - body
+    - 539
+    - 662
+  label: 風池二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2d7
+    span:
+    - body
+    - 662
+    - 1028
+  label: 伏人耳後六穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d2
+    span:
+    - body
+    - 668
+    - 724
+  label: 顱息二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d3
+    span:
+    - body
+    - 724
+    - 749
+  label: 瘈脈二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d4
+    span:
+    - body
+    - 749
+    - 830
+  label: 完骨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d5
+    span:
+    - body
+    - 830
+    - 915
+  label: 竅陰二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d6
+    span:
+    - body
+    - 915
+    - 972
+  label: 浮白二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d2.d7d7
+    span:
+    - body
+    - 972
+    - 1028
+  label: 翳風二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5d3
+    span:
+    - body
+    - 1028
+    - 3888
+  label: 伏人背脊圖
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3d4
+    span:
+    - body
+    - 1033
+    - 1615
+  label: 脊中第一行十三穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d2
+    span:
+    - body
+    - 1041
+    - 1094
+  label: 大椎
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d3
+    span:
+    - body
+    - 1094
+    - 1141
+  label: 陶道
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d4
+    span:
+    - body
+    - 1141
+    - 1186
+  label: 身柱
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d5
+    span:
+    - body
+    - 1186
+    - 1234
+  label: 神道
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d6
+    span:
+    - body
+    - 1234
+    - 1265
+  label: 靈臺
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d7
+    span:
+    - body
+    - 1265
+    - 1298
+  label: 至陽
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d8
+    span:
+    - body
+    - 1298
+    - 1327
+  label: 筋縮
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d9
+    span:
+    - body
+    - 1327
+    - 1344
+  label: 脊腧
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d10
+    span:
+    - body
+    - 1344
+    - 1377
+  label: 懸樞
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d11
+    span:
+    - body
+    - 1377
+    - 1419
+  label: 命門
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d12
+    span:
+    - body
+    - 1419
+    - 1441
+  label: 陽關
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d13
+    span:
+    - body
+    - 1441
+    - 1510
+  label: 腰腧
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d4d14
+    span:
+    - body
+    - 1510
+    - 1615
+  label: 長強
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3d5
+    span:
+    - body
+    - 1615
+    - 3001
+  label: 脊中第二行二十五穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d2
+    span:
+    - body
+    - 1624
+    - 1651
+  label: 大杼二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d3
+    span:
+    - body
+    - 1651
+    - 1714
+  label: 風門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d4
+    span:
+    - body
+    - 1714
+    - 1779
+  label: 肺腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d5
+    span:
+    - body
+    - 1779
+    - 1816
+  label: 厥陰腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d6
+    span:
+    - body
+    - 1816
+    - 1837
+  label: 心腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d7
+    span:
+    - body
+    - 1837
+    - 1873
+  label: 督腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d8
+    span:
+    - body
+    - 1873
+    - 1957
+  label: 鬲膈腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d9
+    span:
+    - body
+    - 1957
+    - 2039
+  label: 肝腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d10
+    span:
+    - body
+    - 2039
+    - 2098
+  label: 膽腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d11
+    span:
+    - body
+    - 2098
+    - 2199
+  label: 脾腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d12
+    span:
+    - body
+    - 2199
+    - 2258
+  label: 胃腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d13
+    span:
+    - body
+    - 2258
+    - 2318
+  label: 三焦腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d14
+    span:
+    - body
+    - 2318
+    - 2419
+  label: 腎腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d15
+    span:
+    - body
+    - 2419
+    - 2441
+  label: 氣海腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d16
+    span:
+    - body
+    - 2441
+    - 2504
+  label: 大腸腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d17
+    span:
+    - body
+    - 2504
+    - 2540
+  label: 關元腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d18
+    span:
+    - body
+    - 2540
+    - 2602
+  label: 小腸腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d19
+    span:
+    - body
+    - 2602
+    - 2682
+  label: 膀胱腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d20
+    span:
+    - body
+    - 2682
+    - 2733
+  label: 中膂腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d21
+    span:
+    - body
+    - 2733
+    - 2754
+  label: 白環腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d22
+    span:
+    - body
+    - 2754
+    - 2806
+  label: 上窌二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d23
+    span:
+    - body
+    - 2806
+    - 2862
+  label: 次窌二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d24
+    span:
+    - body
+    - 2862
+    - 2910
+  label: 中窌二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d25
+    span:
+    - body
+    - 2910
+    - 2962
+  label: 下窌二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d5d26
+    span:
+    - body
+    - 2962
+    - 3001
+  label: 會陰二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3d6
+    span:
+    - body
+    - 3001
+    - 3888
+  label: 脊中第三行十四穴
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d2
+    span:
+    - body
+    - 3009
+    - 3064
+  label: 附分二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d3
+    span:
+    - body
+    - 3064
+    - 3127
+  label: 魄戶二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d4
+    span:
+    - body
+    - 3127
+    - 3342
+  label: 膏肓腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d5
+    span:
+    - body
+    - 3342
+    - 3379
+  label: 神堂二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d6
+    span:
+    - body
+    - 3379
+    - 3489
+  label: 噫嘻二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d7
+    span:
+    - body
+    - 3489
+    - 3527
+  label: 鬲關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d8
+    span:
+    - body
+    - 3527
+    - 3568
+  label: 魂門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d9
+    span:
+    - body
+    - 3568
+    - 3623
+  label: 陽綱二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d10
+    span:
+    - body
+    - 3623
+    - 3669
+  label: 意舍二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d11
+    span:
+    - body
+    - 3669
+    - 3708
+  label: 胃倉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d12
+    span:
+    - body
+    - 3708
+    - 3742
+  label: 肓門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d13
+    span:
+    - body
+    - 3742
+    - 3795
+  label: 志室二穴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d14
+    span:
+    - body
+    - 3795
+    - 3845
+  label: 胞肓二次
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ee023_jc_004-d5.d3.d6d15
+    span:
+    - body
+    - 3845
+    - 3888
+  label: 秩邊二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.h1s1
+    span:
+    - body
+    - 0
+    - 919
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6d2
+    span:
+    - body
+    - 2
+    - 919
+  label: 伏人手少陽三焦經圖
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2d4
+    span:
+    - body
+    - 11
+    - 919
+  label: 手少陽三焦經十七穴
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d2
+    span:
+    - body
+    - 20
+    - 139
+  label: 關衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d3
+    span:
+    - body
+    - 139
+    - 214
+  label: 腋門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d4
+    span:
+    - body
+    - 214
+    - 282
+  label: 中渚二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d5
+    span:
+    - body
+    - 282
+    - 328
+  label: 陽池二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d6
+    span:
+    - body
+    - 328
+    - 374
+  label: 外關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d7
+    span:
+    - body
+    - 374
+    - 466
+  label: 支溝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d8
+    span:
+    - body
+    - 466
+    - 495
+  label: 會宗二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d9
+    span:
+    - body
+    - 495
+    - 533
+  label: 三陽絡二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d10
+    span:
+    - body
+    - 533
+    - 563
+  label: 四瀆二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d11
+    span:
+    - body
+    - 563
+    - 667
+  label: 天井二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d12
+    span:
+    - body
+    - 667
+    - 711
+  label: 清冷泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d13
+    span:
+    - body
+    - 711
+    - 749
+  label: 消濼二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d14
+    span:
+    - body
+    - 749
+    - 774
+  label: 天宗二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d15
+    span:
+    - body
+    - 774
+    - 806
+  label: 臑腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d16
+    span:
+    - body
+    - 806
+    - 844
+  label: 肩外腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d17
+    span:
+    - body
+    - 844
+    - 884
+  label: 肩中腧二穴
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3ee023_jc_005-d6.d2.d4d18
+    span:
+    - body
+    - 884
+    - 919
+  label: 曲垣二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.h1s1
+    span:
+    - body
+    - 0
+    - 2027
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7d2
+    span:
+    - body
+    - 2
+    - 661
+  label: 伏人手太陽小腸經圖
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2d4
+    span:
+    - body
+    - 11
+    - 661
+  label: 手太陽小腸經九穴
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d2
+    span:
+    - body
+    - 19
+    - 91
+  label: 少澤二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d3
+    span:
+    - body
+    - 91
+    - 157
+  label: 前谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d4
+    span:
+    - body
+    - 157
+    - 227
+  label: 後谿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d5
+    span:
+    - body
+    - 227
+    - 323
+  label: 腕骨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d6
+    span:
+    - body
+    - 323
+    - 439
+  label: 陽谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d7
+    span:
+    - body
+    - 439
+    - 475
+  label: 養老二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d8
+    span:
+    - body
+    - 475
+    - 526
+  label: 支正二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d9
+    span:
+    - body
+    - 526
+    - 609
+  label: 小海二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d2.d4d10
+    span:
+    - body
+    - 609
+    - 661
+  label: 肩貞二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7d3
+    span:
+    - body
+    - 661
+    - 2027
+  label: 伏人足太陽膀胱經圖
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3d4
+    span:
+    - body
+    - 670
+    - 2027
+  label: 足太陽膀胱經十七穴
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d2
+    span:
+    - body
+    - 679
+    - 758
+  label: 至陰二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d3
+    span:
+    - body
+    - 758
+    - 854
+  label: 通谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d4
+    span:
+    - body
+    - 854
+    - 936
+  label: 束骨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d5
+    span:
+    - body
+    - 936
+    - 1030
+  label: 京骨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d6
+    span:
+    - body
+    - 1030
+    - 1089
+  label: 申脈二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d7
+    span:
+    - body
+    - 1089
+    - 1142
+  label: 金門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d8
+    span:
+    - body
+    - 1142
+    - 1213
+  label: 僕參二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d9
+    span:
+    - body
+    - 1213
+    - 1335
+  label: 崑崙二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d10
+    span:
+    - body
+    - 1335
+    - 1427
+  label: 承山二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d11
+    span:
+    - body
+    - 1427
+    - 1513
+  label: 飛揚二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d12
+    span:
+    - body
+    - 1513
+    - 1617
+  label: 承筋二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d13
+    span:
+    - body
+    - 1617
+    - 1667
+  label: 合陽二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d14
+    span:
+    - body
+    - 1667
+    - 1789
+  label: 委中二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d15
+    span:
+    - body
+    - 1789
+    - 1881
+  label: 委陽二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d16
+    span:
+    - body
+    - 1881
+    - 1922
+  label: 浮郄二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d17
+    span:
+    - body
+    - 1922
+    - 1951
+  label: 殷門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3ee023_jc_006-d7.d3.d4d18
+    span:
+    - body
+    - 1951
+    - 2027
+  label: 扶承二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.h1s1
+    span:
+    - body
+    - 0
+    - 2564
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8d2
+    span:
+    - body
+    - 2
+    - 866
+  label: 側人頭頸之圖
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2d4
+    span:
+    - body
+    - 8
+    - 866
+  label: 側人頭頸二十穴
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d2
+    span:
+    - body
+    - 15
+    - 50
+  label: 頷厭二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d3
+    span:
+    - body
+    - 50
+    - 86
+  label: 懸顱二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d4
+    span:
+    - body
+    - 86
+    - 131
+  label: 懸釐二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d5
+    span:
+    - body
+    - 131
+    - 163
+  label: 天衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d6
+    span:
+    - body
+    - 163
+    - 206
+  label: 率谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d7
+    span:
+    - body
+    - 206
+    - 247
+  label: 曲鬢二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d8
+    span:
+    - body
+    - 247
+    - 289
+  label: 角孫二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d9
+    span:
+    - body
+    - 289
+    - 321
+  label: 和髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d10
+    span:
+    - body
+    - 321
+    - 358
+  label: 耳門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d11
+    span:
+    - body
+    - 358
+    - 417
+  label: 聽會二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d12
+    span:
+    - body
+    - 417
+    - 465
+  label: 聽宮二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d13
+    span:
+    - body
+    - 465
+    - 521
+  label: 天容二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d14
+    span:
+    - body
+    - 521
+    - 547
+  label: 天牖二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d15
+    span:
+    - body
+    - 547
+    - 609
+  label: 缺盆二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d16
+    span:
+    - body
+    - 609
+    - 645
+  label: 扶突二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d17
+    span:
+    - body
+    - 645
+    - 708
+  label: 天窗二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d18
+    span:
+    - body
+    - 708
+    - 749
+  label: 天鼎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d19
+    span:
+    - body
+    - 749
+    - 781
+  label: 人迎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d20
+    span:
+    - body
+    - 781
+    - 824
+  label: 水突二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d2.d4d21
+    span:
+    - body
+    - 824
+    - 866
+  label: 氣舍二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8d3
+    span:
+    - body
+    - 866
+    - 1379
+  label: 側脅之圖
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3d4
+    span:
+    - body
+    - 870
+    - 1379
+  label: 側脅十穴
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d2
+    span:
+    - body
+    - 874
+    - 1007
+  label: 章門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d3
+    span:
+    - body
+    - 1007
+    - 1082
+  label: 京門二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d4
+    span:
+    - body
+    - 1082
+    - 1116
+  label: 帶脈二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d5
+    span:
+    - body
+    - 1116
+    - 1157
+  label: 五樞二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d6
+    span:
+    - body
+    - 1157
+    - 1190
+  label: 維道二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d7
+    span:
+    - body
+    - 1190
+    - 1230
+  label: 居髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d8
+    span:
+    - body
+    - 1230
+    - 1254
+  label: 泉腋二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d9
+    span:
+    - body
+    - 1254
+    - 1304
+  label: 大包二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d10
+    span:
+    - body
+    - 1304
+    - 1332
+  label: 輒筋二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d3.d4d11
+    span:
+    - body
+    - 1332
+    - 1379
+  label: 天池二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8d4
+    span:
+    - body
+    - 1379
+    - 2564
+  label: 側人手陽明大腸經圖
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4d4
+    span:
+    - body
+    - 1388
+    - 2564
+  label: 手陽明大腸經二十穴
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d2
+    span:
+    - body
+    - 1397
+    - 1481
+  label: 商陽二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d3
+    span:
+    - body
+    - 1481
+    - 1530
+  label: 二間二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d4
+    span:
+    - body
+    - 1530
+    - 1607
+  label: 三間二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d5
+    span:
+    - body
+    - 1607
+    - 1682
+  label: 合谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d6
+    span:
+    - body
+    - 1682
+    - 1782
+  label: 陽谿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d7
+    span:
+    - body
+    - 1782
+    - 1824
+  label: 偏歷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d8
+    span:
+    - body
+    - 1824
+    - 1896
+  label: 溫留二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d9
+    span:
+    - body
+    - 1896
+    - 1932
+  label: 下廉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d10
+    span:
+    - body
+    - 1932
+    - 1961
+  label: 上廉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d11
+    span:
+    - body
+    - 1961
+    - 1998
+  label: 三里二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d12
+    span:
+    - body
+    - 1998
+    - 2122
+  label: 曲池二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d13
+    span:
+    - body
+    - 2122
+    - 2151
+  label: 肘髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d14
+    span:
+    - body
+    - 2151
+    - 2209
+  label: 五里二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d15
+    span:
+    - body
+    - 2209
+    - 2239
+  label: 臂臑二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d16
+    span:
+    - body
+    - 2239
+    - 2264
+  label: 肩髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d17
+    span:
+    - body
+    - 2264
+    - 2289
+  label: 秉風二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d18
+    span:
+    - body
+    - 2289
+    - 2379
+  label: 肩井二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d19
+    span:
+    - body
+    - 2379
+    - 2424
+  label: 天髎二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d20
+    span:
+    - body
+    - 2424
+    - 2520
+  label: 肩髃二穴
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3ee023_jc_007-d8.d4.d4d21
+    span:
+    - body
+    - 2520
+    - 2564
+  label: 巨骨二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.h1s1
+    span:
+    - body
+    - 0
+    - 2714
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9d2
+    span:
+    - body
+    - 2
+    - 984
+  label: 側人足少陽膽經圖
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2d4
+    span:
+    - body
+    - 10
+    - 984
+  label: 足少陽膽經十五穴
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d2
+    span:
+    - body
+    - 18
+    - 80
+  label: 竅陰二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d3
+    span:
+    - body
+    - 80
+    - 190
+  label: 俠谿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d4
+    span:
+    - body
+    - 190
+    - 213
+  label: 地五會二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d5
+    span:
+    - body
+    - 213
+    - 334
+  label: 臨泣二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d6
+    span:
+    - body
+    - 334
+    - 407
+  label: 丘墟二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d7
+    span:
+    - body
+    - 407
+    - 458
+  label: 跗陽二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d8
+    span:
+    - body
+    - 458
+    - 533
+  label: 懸鐘二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d9
+    span:
+    - body
+    - 533
+    - 630
+  label: 陽輔二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d10
+    span:
+    - body
+    - 630
+    - 708
+  label: 光明二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d11
+    span:
+    - body
+    - 708
+    - 740
+  label: 外丘二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d12
+    span:
+    - body
+    - 740
+    - 785
+  label: 陽交二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d13
+    span:
+    - body
+    - 785
+    - 871
+  label: 陽陵泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d14
+    span:
+    - body
+    - 871
+    - 890
+  label: 陽關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d15
+    span:
+    - body
+    - 890
+    - 910
+  label: 中瀆二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d2.d4d16
+    span:
+    - body
+    - 910
+    - 984
+  label: 環跳二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9d3
+    span:
+    - body
+    - 984
+    - 1848
+  label: 側人足厥陰肝經圖
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3d4
+    span:
+    - body
+    - 992
+    - 1848
+  label: 足厥陰肝經十一穴
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d2
+    span:
+    - body
+    - 1000
+    - 1095
+  label: 大訓二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d3
+    span:
+    - body
+    - 1095
+    - 1221
+  label: 行間二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d4
+    span:
+    - body
+    - 1221
+    - 1333
+  label: 太衝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d5
+    span:
+    - body
+    - 1333
+    - 1445
+  label: 中封二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d6
+    span:
+    - body
+    - 1445
+    - 1521
+  label: 蠡溝二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d7
+    span:
+    - body
+    - 1521
+    - 1579
+  label: 中都二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d8
+    span:
+    - body
+    - 1579
+    - 1610
+  label: 膝關二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d9
+    span:
+    - body
+    - 1610
+    - 1749
+  label: 曲泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d10
+    span:
+    - body
+    - 1749
+    - 1778
+  label: 陰包二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d11
+    span:
+    - body
+    - 1778
+    - 1812
+  label: 五里二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d3.d4d12
+    span:
+    - body
+    - 1812
+    - 1848
+  label: 陰廉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9d4
+    span:
+    - body
+    - 1848
+    - 2714
+  label: 側人足少陰腎經圖
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4d4
+    span:
+    - body
+    - 1856
+    - 2714
+  label: 足少陰腎經十穴
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d2
+    span:
+    - body
+    - 1863
+    - 1965
+  label: 湧泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d3
+    span:
+    - body
+    - 1965
+    - 2097
+  label: 然谷二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d4
+    span:
+    - body
+    - 2097
+    - 2213
+  label: 太谿二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d5
+    span:
+    - body
+    - 2213
+    - 2295
+  label: 大鐘二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d6
+    span:
+    - body
+    - 2295
+    - 2341
+  label: 水泉二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d7
+    span:
+    - body
+    - 2341
+    - 2413
+  label: 照海二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d8
+    span:
+    - body
+    - 2413
+    - 2542
+  label: 復溜二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d9
+    span:
+    - body
+    - 2542
+    - 2590
+  label: 交信二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d10
+    span:
+    - body
+    - 2590
+    - 2627
+  label: 築賓二穴
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3ee023_jc_008-d9.d4.d4d11
+    span:
+    - body
+    - 2627
+    - 2714
+  label: 陰谷二穴
+  type: section
+  level: 4
+hash: sha256:f770d46d8969b24e0642025524ff21b74caff40e9e8fe14ec4f14bed6d13d82c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
